@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+
+# Environment variables
+.env
+
+# Virtual environment
+.venv/
+
+# Git
+.git/
